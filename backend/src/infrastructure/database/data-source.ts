@@ -4,6 +4,7 @@ import 'dotenv/config';
 
 //Entities
 import { UserEntity } from "src/domain/user/user.entity";
+import { UserEventEntity } from "src/domain/user/user-event.entity";
 
 const options: DataSourceOptions = {
     type: process.env.DB_POSTGRES_TYPE as any,
@@ -13,7 +14,8 @@ const options: DataSourceOptions = {
     password: process.env.DB_POSTGRES_PASSWORD,
     database: process.env.DB_POSTGRES_DATABASE,
     entities: [
-        UserEntity
+        UserEntity,
+        UserEventEntity
     ],
     synchronize: false,
     migrations: ['dist/infrastructure/database/migrations/*{.ts,.js}'],

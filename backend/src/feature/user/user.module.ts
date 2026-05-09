@@ -16,7 +16,6 @@ import { RouterModule } from "@nestjs/core";
     ],
     controllers: [],
     providers: [],
-    exports: [UserModule],
 })
 
 export class UserModule { }
