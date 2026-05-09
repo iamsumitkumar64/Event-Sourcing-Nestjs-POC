@@ -15,7 +15,7 @@ export class UserEventRepository extends Repository<UserEventEntity> {
     }
 
     async getEventsByAggregateId(aggregateId: string) {
-        return await this.findOne({ where: { aggregateId }, });
+        return await this.find({ where: { aggregateId }, });
     }
 
     async findByEmail(email: string) {

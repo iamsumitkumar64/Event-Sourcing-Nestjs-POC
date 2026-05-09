@@ -59,7 +59,7 @@ export class RegisterUserService {
             };
         }
 
-        const uuid = registrationEvent.aggregateId;
+        const uuid = registrationEvent[0].aggregateId;
 
         // get all events of this user
         const events = await this.userEventRepo.getEventsByAggregateId(uuid);
